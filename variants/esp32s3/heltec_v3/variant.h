@@ -42,3 +42,21 @@
 #define SX126X_DIO3_TCXO_VOLTAGE 1.8
 
 #define HAS_32768HZ 1
+
+// #define USE_SX1262
+#define USE_RF95
+
+#undef LORA_SCK
+#undef LORA_MISO
+#undef LORA_MOSI
+#undef LORA_CS
+
+#define LORA_SCK 48
+#define LORA_MISO 41   // Або ваш пін, куди припаяно MISO
+#define LORA_MOSI 40
+#define LORA_CS 47     // NSS
+
+#define LORA_RESET 42  // RST
+#define LORA_DIO0 38   // DIO0
+#define LORA_DIO1 39   // DIO1
+#define LORA_DIO2 RADIOLIB_NC
